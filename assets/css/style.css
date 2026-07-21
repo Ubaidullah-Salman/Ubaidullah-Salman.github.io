@@ -520,6 +520,58 @@ main {
 
 .about-text p { margin-bottom: 15px; }
 
+.about-text strong {
+  font-weight: var(--fw-600);
+  color: var(--white-2);
+}
+
+.about-text em {
+  color: var(--orange-yellow-crayola);
+  font-style: normal;
+}
+
+.about-projects-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+  padding-left: 4px;
+}
+
+.about-projects-list li {
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border-left: 3px solid var(--orange-yellow-crayola);
+  border-radius: 0 8px 8px 0;
+  line-height: 1.5;
+}
+
+.about-stack-box {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--jet);
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-bottom: 15px;
+}
+
+.about-stack-box > p {
+  margin-bottom: 10px !important;
+  font-size: var(--fs-5);
+}
+
+.about-stack-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.about-stack-list li {
+  font-size: var(--fs-7);
+  line-height: 1.5;
+}
+
 
 
 /**
